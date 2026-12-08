@@ -6,16 +6,6 @@
 <title>FAVIAXY — The Fashion Edit</title>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
-
-:root {
-    --cream: #f8f6f1;
-    --black: #171715;
-    --gray: #77756f;
-    --line: #dedbd4;
-    --accent: #a64b37;
-}
-
 * {
     margin: 0;
     padding: 0;
@@ -27,439 +17,358 @@ html {
 }
 
 body {
-    background: var(--cream);
-    color: var(--black);
-    font-family: 'DM Sans', sans-serif;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-.topline {
-    background: var(--black);
-    color: white;
-    text-align: center;
-    padding: 10px 15px;
-    font-size: 10px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
+    background: #f8f5ef;
+    color: #201e1b;
+    font-family: Arial, sans-serif;
 }
 
 header {
-    padding: 25px 7%;
+    padding: 25px 8%;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    border-bottom: 1px solid var(--line);
+    align-items: center;
+    border-bottom: 1px solid #ded7cc;
 }
 
 .logo {
     font-size: 27px;
-    font-weight: 700;
+    font-weight: bold;
     letter-spacing: 5px;
 }
 
 .logo span {
-    font-weight: 400;
-    color: var(--accent);
+    color: #a34f43;
 }
 
 nav {
     display: flex;
-    gap: 30px;
+    gap: 25px;
 }
 
 nav a {
+    color: #333;
+    text-decoration: none;
     font-size: 11px;
     text-transform: uppercase;
     letter-spacing: 1px;
-    transition: color .2s;
 }
 
 nav a:hover {
-    color: var(--accent);
+    color: #a34f43;
 }
 
 .hero {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    min-height: 570px;
-    padding: 35px 7%;
-    gap: 35px;
-    align-items: center;
+    padding: 100px 8% 110px;
+    background: #eee6da;
+    position: relative;
+    overflow: hidden;
 }
 
-.hero-text {
-    padding: 35px 0;
+.hero::after {
+    content: "F";
+    position: absolute;
+    right: 8%;
+    top: -110px;
+    font-family: Georgia, serif;
+    font-size: 520px;
+    color: rgba(163, 79, 67, 0.07);
+    pointer-events: none;
 }
 
-.eyebrow {
-    color: var(--accent);
+.label {
     font-size: 10px;
-    letter-spacing: 3px;
+    letter-spacing: 4px;
     text-transform: uppercase;
+    color: #a34f43;
     margin-bottom: 25px;
 }
 
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
 h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(48px, 6vw, 82px);
-    line-height: 1.05;
-    font-weight: 400;
-    letter-spacing: -2px;
+    font-size: clamp(55px, 9vw, 112px);
+    line-height: 0.98;
+    position: relative;
+    z-index: 1;
 }
 
 h1 em {
-    color: var(--accent);
-    font-weight: 400;
+    color: #a34f43;
+    font-weight: normal;
 }
 
-.hero-description {
-    max-width: 380px;
-    color: var(--gray);
-    font-size: 13px;
+.hero p {
+    max-width: 430px;
+    color: #6e665d;
     line-height: 1.9;
-    margin: 25px 0 30px;
+    font-size: 14px;
+    margin: 30px 0;
+    position: relative;
+    z-index: 1;
 }
 
 .button {
     display: inline-block;
-    background: var(--black);
+    background: #201e1b;
     color: white;
-    padding: 17px 27px;
+    padding: 17px 28px;
+    text-decoration: none;
     font-size: 10px;
-    letter-spacing: 2px;
     text-transform: uppercase;
-    transition: background .3s;
+    letter-spacing: 2px;
+    position: relative;
+    z-index: 1;
+    transition: background 0.3s;
 }
 
 .button:hover {
-    background: var(--accent);
+    background: #a34f43;
 }
 
-.hero-image {
-    height: 490px;
-    position: relative;
-    overflow: hidden;
-    background: #e6ddd1;
-}
-
-.hero-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform .6s;
-}
-
-.hero-image:hover img {
-    transform: scale(1.04);
-}
-
-.image-label {
-    position: absolute;
-    bottom: 20px;
-    left: 20px;
-    background: var(--cream);
-    padding: 12px 16px;
-    font-size: 10px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.ticker {
-    background: #e9e3d9;
-    padding: 22px 10px;
+.marquee {
+    padding: 23px 10px;
     text-align: center;
-    font-family: 'Playfair Display', serif;
-    font-size: 21px;
+    background: #a34f43;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 19px;
     font-style: italic;
-    word-spacing: 8px;
+    letter-spacing: 2px;
 }
 
 section {
-    padding: 95px 7%;
+    padding: 85px 8%;
 }
 
-.section-top {
-    display: flex;
-    align-items: end;
-    justify-content: space-between;
-    margin-bottom: 40px;
-    gap: 20px;
+.section-heading {
+    margin-bottom: 45px;
 }
 
-.section-label {
-    color: var(--accent);
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    margin-bottom: 12px;
+.section-heading h2 {
+    font-size: clamp(38px, 5vw, 58px);
+    margin-top: 12px;
 }
 
-h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(34px, 4vw, 51px);
-    font-weight: 400;
-    line-height: 1.15;
-}
-
-.section-note {
-    max-width: 240px;
-    font-size: 12px;
-    color: var(--gray);
-    line-height: 1.8;
-}
-
-.trend-grid {
+.trends {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 22px;
 }
 
-.trend-card {
-    min-width: 0;
-}
-
-.trend-image {
-    height: 350px;
-    overflow: hidden;
-    background: #e7dfd4;
-}
-
-.trend-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform .5s;
-}
-
-.trend-card:hover img {
-    transform: scale(1.04);
+.card {
+    border-top: 1px solid #cfc5b7;
+    padding-top: 22px;
 }
 
 .card-number {
-    font-size: 10px;
-    color: var(--accent);
+    color: #a34f43;
+    font-size: 11px;
     letter-spacing: 2px;
-    margin-top: 20px;
 }
 
-.trend-card h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    font-weight: 400;
-    margin: 8px 0;
+.card-symbol {
+    height: 190px;
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eae0d3;
+    font-family: Georgia, serif;
+    font-size: 100px;
+    color: #a34f43;
+    transition: background 0.3s, color 0.3s;
 }
 
-.trend-card p {
-    color: var(--gray);
-    font-size: 12px;
-    line-height: 1.8;
+.card:nth-child(2) .card-symbol {
+    background: #dfddd3;
+    color: #666c5b;
+}
+
+.card:nth-child(3) .card-symbol {
+    background: #e7d6d1;
+    color: #784c45;
+}
+
+.card:hover .card-symbol {
+    background: #201e1b;
+    color: #f8f5ef;
+}
+
+.card h3 {
+    font-size: 29px;
+    margin-bottom: 13px;
+}
+
+.card p {
+    color: #746c63;
+    font-size: 13px;
+    line-height: 1.9;
 }
 
 .about {
-    background: #e9e3d9;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 65px;
-    align-items: center;
+    background: #eae0d3;
+    text-align: center;
 }
 
-.about-image {
-    height: 440px;
-    overflow: hidden;
+.about h2 {
+    font-size: clamp(40px, 6vw, 67px);
+    max-width: 700px;
+    margin: 0 auto 25px;
 }
 
-.about-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+.about h2 em {
+    color: #a34f43;
 }
 
-.about-text p {
-    color: #65615b;
-    font-size: 13px;
+.about p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #6e665d;
+    font-size: 14px;
     line-height: 2;
-    margin: 22px 0;
 }
 
-.stats {
-    display: flex;
-    gap: 35px;
-    margin-top: 35px;
+.values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 55px;
 }
 
-.stat strong {
+.value {
+    padding: 25px 15px;
+    border-top: 1px solid #cfc5b7;
+}
+
+.value strong {
     display: block;
-    font-family: 'Playfair Display', serif;
-    font-size: 30px;
-    font-weight: 400;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: normal;
+    margin-bottom: 12px;
 }
 
-.stat span {
-    font-size: 9px;
+.value span {
+    font-size: 10px;
+    letter-spacing: 2px;
     text-transform: uppercase;
-    letter-spacing: 1px;
-    color: var(--gray);
 }
 
 .brands {
     text-align: center;
 }
 
-.brands-list {
+.brands h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    margin-bottom: 40px;
+}
+
+.brand-list {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    margin-top: 45px;
+    border-top: 1px solid #ded7cc;
+    border-bottom: 1px solid #ded7cc;
 }
 
 .brand {
-    padding: 32px 10px;
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(17px, 2.5vw, 28px);
-    border-right: 1px solid var(--line);
-}
-
-.brand:last-child {
-    border-right: none;
+    padding: 30px 5px;
+    font-family: Georgia, serif;
+    font-size: clamp(15px, 2.5vw, 27px);
+    letter-spacing: 1px;
 }
 
 .quote {
-    background: var(--black);
-    color: var(--cream);
+    background: #201e1b;
+    color: #f8f5ef;
+    padding: 90px 8%;
     text-align: center;
-    padding: 90px 7%;
-}
-
-.quote blockquote {
-    max-width: 800px;
-    margin: auto;
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(30px, 5vw, 53px);
-    line-height: 1.4;
-}
-
-.quote blockquote em {
-    color: #c38a76;
 }
 
 .quote p {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 5vw, 55px);
+    line-height: 1.4;
+}
+
+.quote em {
+    color: #d5a094;
+}
+
+.quote span {
+    display: block;
     margin-top: 25px;
-    color: #aaa59c;
+    color: #b7aea3;
     font-size: 10px;
     letter-spacing: 3px;
-    text-transform: uppercase;
 }
 
 footer {
-    padding: 35px 7%;
+    padding: 30px 8%;
     display: flex;
     justify-content: space-between;
-    align-items: center;
     gap: 20px;
     flex-wrap: wrap;
-}
-
-footer .logo {
-    font-size: 20px;
+    align-items: center;
 }
 
 footer p {
-    color: var(--gray);
+    color: #746c63;
     font-size: 10px;
     line-height: 1.8;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 700px) {
     header {
-        padding: 22px 5%;
-        flex-wrap: wrap;
+        flex-direction: column;
         gap: 20px;
-    }
-
-    .logo {
-        font-size: 23px;
     }
 
     nav {
         gap: 16px;
         flex-wrap: wrap;
-    }
-
-    nav a {
-        font-size: 9px;
+        justify-content: center;
     }
 
     .hero {
-        grid-template-columns: 1fr;
-        padding: 35px 5%;
-        gap: 15px;
-    }
-
-    .hero-image {
-        height: 390px;
+        padding: 75px 6%;
     }
 
     section {
-        padding: 65px 5%;
+        padding: 65px 6%;
     }
 
-    .section-top {
-        align-items: start;
-        flex-direction: column;
-    }
-
-    .trend-grid {
+    .trends {
         grid-template-columns: 1fr;
-        gap: 35px;
+        gap: 40px;
     }
 
-    .trend-image {
-        height: 420px;
+    .card-symbol {
+        height: 220px;
     }
 
-    .about {
+    .values {
         grid-template-columns: 1fr;
-        gap: 35px;
+        gap: 10px;
     }
 
-    .about-image {
-        height: 350px;
-    }
-
-    .brands-list {
+    .brand-list {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .brand:nth-child(2) {
-        border-right: none;
+    .brand:nth-child(odd) {
+        border-right: 1px solid #ded7cc;
     }
 
     .brand:nth-child(-n+2) {
-        border-bottom: 1px solid var(--line);
+        border-bottom: 1px solid #ded7cc;
     }
 
     footer {
         flex-direction: column;
-        align-items: start;
-    }
-}
-
-@media (max-width: 400px) {
-    .hero-image {
-        height: 320px;
-    }
-
-    .trend-image {
-        height: 330px;
-    }
-
-    .stats {
-        gap: 20px;
+        text-align: center;
     }
 }
 </style>
@@ -467,122 +376,78 @@ footer p {
 
 <body>
 
-<div class="topline">
-    Your daily dose of fashion inspiration · Est. 2026
-</div>
-
 <header>
-    <a class="logo" href="#home">FAVIAXY<span>.</span></a>
-
+    <a class="logo">FAVIAXY<span>.</span></a>
     <nav>
-        <a href="#trends">Trends</a>
-        <a href="#about">Our vision</a>
-        <a href="#brands">Designers</a>
+        <a href="#trends">Тренды</a>
+        <a href="#about">О проекте</a>
+        <a href="#brands">Бренды</a>
     </nav>
 </header>
 
 <main>
 
-<section class="hero" id="home">
-    <div class="hero-text">
-        <div class="eyebrow">The Fashion Edit · No. 001</div>
+<div class="hero">
+    <div class="label">The Fashion Edit · 2026</div>
 
-        <h1>
-            Style is<br>
-            an art.<br>
-            <em>Be the muse.</em>
-        </h1>
+    <h1>
+        Style is<br>
+        an art.<br>
+        <em>Be the muse.</em>
+    </h1>
 
-        <p class="hero-description">
-            A curated destination for those who see fashion
-            as more than clothes. Discover timeless elegance,
-            emerging trends and the art of personal style.
-        </p>
+    <p>
+        FAVIAXY — твой гид в мире моды, эстетики
+        и индивидуального стиля. Исследуй тренды,
+        вдохновляйся культовыми брендами и создавай
+        собственную историю через одежду.
+    </p>
 
-        <a class="button" href="#trends">Explore the edit ↗</a>
-    </div>
+    <a class="button" href="#trends">Открыть журнал ↗</a>
+</div>
 
-    <div class="hero-image">
-        <img
-            src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85"
-            alt="Fashion editorial with an elegant outfit"
-        >
-        <div class="image-label">The art of dressing · 2026</div>
-    </div>
-</section>
-
-<div class="ticker">
-    Less noise. More style. &nbsp; ✳ &nbsp;
-    Wear what feels like you. &nbsp; ✳ &nbsp;
-    Less noise. More style.
+<div class="marquee">
+    Less noise. More style. ✳ Wear what feels like you.
 </div>
 
 <section id="trends">
-    <div class="section-top">
-        <div>
-            <div class="section-label">01 / The edit</div>
-            <h2>Trends worth<br>knowing.</h2>
-        </div>
-
-        <p class="section-note">
-            A thoughtful selection of fashion directions
-            to inspire your wardrobe and express your individuality.
-        </p>
+    <div class="section-heading">
+        <div class="label">01 / Fashion directions</div>
+        <h2>Тренды, которые вдохновляют.</h2>
     </div>
 
-    <div class="trend-grid">
+    <div class="trends">
 
-        <article class="trend-card">
-            <div class="trend-image">
-                <img
-                    src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=85"
-                    alt="Contemporary street style"
-                    loading="lazy"
-                >
-            </div>
-
-            <div class="card-number">TREND 01 — EVERYDAY</div>
-            <h3>Effortless Chic</h3>
-            <p>
-                Relaxed silhouettes, carefully chosen basics
-                and understated details. Looking put together
-                without trying too hard.
-            </p>
-        </article>
-
-        <article class="trend-card">
-            <div class="trend-image">
-                <img
-                    src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=800&q=85"
-                    alt="Minimalist fashion and neutral tones"
-                    loading="lazy"
-                >
-            </div>
-
-            <div class="card-number">TREND 02 — AESTHETIC</div>
+        <article class="card">
+            <div class="card-number">TREND 01</div>
+            <div class="card-symbol">A</div>
             <h3>Quiet Luxury</h3>
             <p>
-                Neutral palettes, beautiful textures and
-                timeless pieces. An aesthetic that proves
-                elegance never needs to shout.
+                Сдержанная роскошь, спокойные оттенки,
+                качественные материалы и лаконичные силуэты.
+                Стиль, которому не нужны громкие заявления.
             </p>
         </article>
 
-        <article class="trend-card">
-            <div class="trend-image">
-                <img
-                    src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=85"
-                    alt="Fashion styling and curated wardrobe"
-                    loading="lazy"
-                >
-            </div>
-
-            <div class="card-number">TREND 03 — PERSONALITY</div>
-            <h3>Personal Expression</h3>
+        <article class="card">
+            <div class="card-number">TREND 02</div>
+            <div class="card-symbol">✳</div>
+            <h3>Minimalism</h3>
             <p>
-                Unexpected combinations, statement accessories
-                and a little experimentation. The best trend
-                is the one you make your own.
+                Чистые линии, продуманные сочетания
+                и универсальные вещи. Меньше лишнего —
+                больше возможностей для самовыражения.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="card-number">TREND 03</div>
+            <div class="card-symbol">F</div>
+            <h3>Personal Style</h3>
+            <p>
+                Необычные аксессуары, смелые комбинации
+                и индивидуальность. Главный тренд —
+                создавать собственные правила.
             </p>
         </article>
 
@@ -590,56 +455,45 @@ footer p {
 </section>
 
 <section class="about" id="about">
-    <div class="about-image">
-        <img
-            src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85"
-            alt="Modern fashion editorial"
-            loading="lazy"
-        >
-    </div>
+    <div class="label">02 / Our philosophy</div>
 
-    <div class="about-text">
-        <div class="section-label">02 / Our philosophy</div>
+    <h2>
+        Fashion is a feeling.<br>
+        <em>Style is your voice.</em>
+    </h2>
 
-        <h2>Fashion is<br>a feeling.</h2>
+    <p>
+        FAVIAXY — независимый fashion-проект для тех,
+        кто воспринимает моду как искусство самовыражения.
+        Мы рассказываем об эстетике, актуальных направлениях
+        и культуре известных брендов. Наша идея проста:
+        не следовать каждому тренду, а находить то,
+        что действительно отражает твою индивидуальность.
+    </p>
 
-        <p>
-            FAVIAXY is an independent fashion-inspired digital
-            magazine created for curious minds and creative souls.
-            We believe that personal style is a language — a way
-            to communicate who you are without saying a word.
-        </p>
+    <div class="values">
+        <div class="value">
+            <strong>01</strong>
+            <span>Find your style</span>
+        </div>
 
-        <p>
-            From runway inspiration to everyday outfits, our
-            mission is to make the world of fashion feel
-            accessible, exciting and personal.
-        </p>
+        <div class="value">
+            <strong>02</strong>
+            <span>Break the rules</span>
+        </div>
 
-        <div class="stats">
-            <div class="stat">
-                <strong>01</strong>
-                <span>Find your style</span>
-            </div>
-
-            <div class="stat">
-                <strong>02</strong>
-                <span>Break the rules</span>
-            </div>
-
-            <div class="stat">
-                <strong>03</strong>
-                <span>Be yourself</span>
-            </div>
+        <div class="value">
+            <strong>03</strong>
+            <span>Be yourself</span>
         </div>
     </div>
 </section>
 
 <section class="brands" id="brands">
-    <div class="section-label">03 / Fashion universe</div>
-    <h2>The names that inspire.</h2>
+    <div class="label">03 / Fashion universe</div>
+    <h2>Имена, которые вдохновляют.</h2>
 
-    <div class="brands-list">
+    <div class="brand-list">
         <div class="brand">CHANEL</div>
         <div class="brand">PRADA</div>
         <div class="brand">MIU MIU</div>
@@ -648,22 +502,21 @@ footer p {
 </section>
 
 <div class="quote">
-    <blockquote>
+    <p>
         "Fashion fades, but <em>your style</em>
         tells a story that belongs only to you."
-    </blockquote>
-
-    <p>Faviaxy · A point of view, not a dress code</p>
+    </p>
+    <span>FAVIAXY · YOUR STYLE, YOUR STORY</span>
 </div>
 
 </main>
 
 <footer>
-    <a class="logo" href="#home">FAVIAXY<span>.</span></a>
+    <div class="logo">FAVIAXY<span>.</span></div>
 
     <p>
         AN INDEPENDENT FASHION PROJECT<br>
-        CREATED WITH CURIOSITY & LOVE FOR STYLE.
+        CREATED WITH LOVE FOR STYLE.
     </p>
 
     <p>© 2026 FAVIAXY. ALL RIGHTS RESERVED.</p>
